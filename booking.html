@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TravelGo - Booking Details</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="booking-body">
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <h2>TravelGo ✈</h2>
+
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="car.html">Back</a>
+            <a href="my-bookings.html">My Bookings</a>
+        </nav>
+    </header>
+
+    <!-- Heading -->
+    <section class="booking-heading">
+        <h1>Complete Your Booking</h1>
+        <p>Enter your details to continue your journey.</p>
+    </section>
+
+    <!-- Booking Container -->
+    <section class="booking-container">
+
+        <!-- Trip Summary -->
+        <div class="booking-summary">
+
+            <h2>Your Trip Summary</h2>
+
+            <p id="booking-destination">Destination: --</p>
+
+            <p id="booking-car">Selected Car: --</p>
+
+            <p id="booking-distance">Distance: --</p>
+
+            <p id="booking-rate">Rate: --</p>
+
+            <h2 id="booking-price">Total Fare: ₹0</h2>
+
+        </div>
+
+        <!-- Booking Form -->
+        <div class="booking-form">
+
+            <h2>Customer Details</h2>
+
+            <form id="booking-form">
+
+                <label for="customer-name">Full Name</label>
+
+                <input
+                    type="text"
+                    id="customer-name"
+                    placeholder="Enter your full name"
+                    required
+                >
+
+                <label for="customer-mobile">Mobile Number</label>
+
+                <input
+                    type="tel"
+                    id="customer-mobile"
+                    placeholder="Enter 10 digit mobile number"
+                    pattern="[6-9][0-9]{9}"
+                    maxlength="10"
+                    required
+                >
+
+                <label for="pickup-location">Pickup Location</label>
+
+                <input
+                    type="text"
+                    id="pickup-location"
+                    placeholder="Enter pickup location"
+                    required
+                >
+
+                <label for="travel-date">Travel Date</label>
+
+                <input
+                    type="date"
+                    id="travel-date"
+                    required
+                >
+
+                <label for="passengers">Number of Passengers</label>
+
+                <input
+                    type="number"
+                    id="passengers"
+                    min="1"
+                    max="12"
+                    value="1"
+                    required
+                >
+
+                <button type="submit" id="confirm-btn">
+                    Continue
+                </button>
+
+            </form>
+
+            <p id="booking-message"></p>
+
+        </div>
+
+    </section>
+
+    <script src="js/booking.js"></script>
+
+</body>
+</html>

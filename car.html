@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TravelGo - Select Car</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="car-body">
+
+    <header class="navbar">
+        <h2>TravelGo ✈</h2>
+
+        <nav>
+            <a href="home.html">Home</a>
+            <button onclick="history.back()">Back</button>
+            <a href="my-bookings.html">My Bookings</a>
+        </nav>
+    </header>
+
+    <section class="car-heading">
+        <h1>Choose Your Ride</h1>
+        <p>Select your favourite car for a comfortable journey.</p>
+
+        <h2 id="destination-name"></h2>
+    </section>
+
+    <section class="car-section">
+
+        <div class="car-container">
+
+            <div class="car-card">
+                <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=700"
+                alt="Swift Car">
+
+                <div class="car-info">
+                    <h2>Swift</h2>
+                    <p>Economy | 4 Seats</p>
+                    <h3>₹15 / KM</h3>
+                    <button onclick="selectCar('Swift',15)">
+                        Select Car
+                    </button>
+                </div>
+            </div>
+
+            <div class="car-card">
+                <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=700"
+                alt="Ertiga Car">
+
+                <div class="car-info">
+                    <h2>Ertiga</h2>
+                    <p>Family | 6-7 Seats</p>
+                    <h3>₹18 / KM</h3>
+                    <button onclick="selectCar('Ertiga',18)">
+                        Select Car
+                    </button>
+                </div>
+            </div>
+
+            <div class="car-card">
+                <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?w=700"
+                alt="Innova Car">
+
+                <div class="car-info">
+                    <h2>Innova Crysta</h2>
+                    <p>Premium | 6-7 Seats</p>
+                    <h3>₹22 / KM</h3>
+                    <button onclick="selectCar('Innova Crysta',22)">
+                        Select Car
+                    </button>
+                </div>
+            </div>
+
+            <div class="car-card">
+                <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=700"
+                alt="Tempo Traveller">
+
+                <div class="car-info">
+                    <h2>Tempo Traveller</h2>
+                    <p>Group Travel | 12 Seats</p>
+                    <h3>₹28 / KM</h3>
+                    <button onclick="selectCar('Tempo Traveller',28)">
+                        Select Car
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="price-section" id="price-section">
+
+        <h2>Your Trip Summary</h2>
+
+        <p id="selected-car">Selected Car: Not Selected</p>
+
+        <p id="total-distance">Total Distance: --</p>
+
+        <p id="car-rate">Rate: --</p>
+
+        <h2 id="total-price">Total Price: ₹0</h2>
+
+        <button id="book-btn" disabled>
+            Book Now
+        </button>
+
+    </section>
+
+    <script src="js/car.js"></script>
+
+</body>
+</html>

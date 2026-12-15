@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TravelGo - Login</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <div class="login-image">
+            <div class="image-content">
+                <h1>TravelGo</h1>
+                <h2>Explore The World</h2>
+                <p>
+                    Discover beautiful destinations
+                    and make your journey memorable.
+                </p>
+            </div>
+        </div>
+
+        <div class="login-form">
+
+            <div class="logo">
+                <h2>TravelGo ✈</h2>
+                <p>Your Journey, Our Responsibility</p>
+            </div>
+
+            <h2 id="form-title">Welcome Back!</h2>
+            <p id="form-subtitle">Login to continue your journey.</p>
+
+            <form id="auth-form">
+
+                <div class="input-group" id="name-group">
+                    <label>Full Name</label>
+                    <input type="text" id="name"
+                    placeholder="Enter your name">
+                </div>
+
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input type="email" id="email"
+                    placeholder="Enter your email" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Password</label>
+
+                    <div class="password-box">
+                        <input type="password" id="password"
+                        placeholder="Enter password" required>
+
+                        <button type="button" id="toggle-password">
+                            Show
+                        </button>
+                    </div>
+                </div>
+
+                <button type="submit" class="login-btn"
+                id="submit-btn">
+                    Login
+                </button>
+
+            </form>
+
+            <p class="switch-text">
+                <span id="switch-label">Don't have an account?</span>
+                <a href="#" id="switch-mode">Sign Up</a>
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
+
